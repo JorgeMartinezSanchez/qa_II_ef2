@@ -64,7 +64,7 @@ export const config = {
         'appium:newCommandTimeout': 300,
         'bstack:options': {
             deviceName: 'Google Pixel 10',
-            osVersion: '16.0',
+            osVersion: '15.0',
             projectName: 'Proyecto QA',
             buildName: 'Build Tienda',
             sessionName: 'Examen Tienda',
