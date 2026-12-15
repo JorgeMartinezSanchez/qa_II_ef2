@@ -5,18 +5,7 @@ pipeline {
         nodejs 'NodeJS'
     }
 
-    environment {
-        BROWSERSTACK_USER = credentials('browserstack-user')
-        BROWSERSTACK_KEY  = credentials('browserstack-key')
-    }
-
     stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
-
         stage('Instalar dependencias') {
             steps {
                 sh 'npm ci'
@@ -31,7 +20,9 @@ pipeline {
 
         stage('Ejecutar pruebas') {
             steps {
-                sh 'npx wdio run wdio.conf.js'
+                browserstack(credentialsId: 'browserstack-credentials') {
+                    sh 'npx wdio run wdio.conf.js'
+                }
             }
         }
     }
