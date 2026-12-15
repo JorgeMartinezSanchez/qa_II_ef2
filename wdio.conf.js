@@ -63,7 +63,7 @@ export const config = {
         'appium:autoGrantPermissions': true,
         'appium:newCommandTimeout': 300,
         'bstack:options': {
-            deviceName: 'Google Pixel 10',
+            deviceName: 'Google Pixel 9',
             osVersion: '15.0',
             projectName: 'Proyecto QA',
             buildName: 'Build Tienda',
