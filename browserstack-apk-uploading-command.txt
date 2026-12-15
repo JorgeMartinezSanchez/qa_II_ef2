@@ -1,0 +1,1 @@
+curl -u "jorgemartnezsnch_AKZfmp:TU_ACCESS_KEY" -X POST "https://api-cloud.browserstack.com/app-automate/upload" -F "file=@/home/jorge/Downloads/tienda-qa-5.apk"

@@ -59,10 +59,17 @@ export const config = {
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
-        'appium:platformVersion': '15.0',
-        'appium:app': '/home/jorge/Downloads/tienda-qa-5.apk',   // ruta absoluta
+        'appium:app': 'bs://PEGA_AQUI_TU_ID',
         'appium:autoGrantPermissions': true,
-        'appium:newCommandTimeout': 300
+        'appium:newCommandTimeout': 300,
+        'bstack:options': {
+            deviceName: 'Google Pixel 10',
+            osVersion: '16.0',
+            projectName: 'Proyecto QA',
+            buildName: 'Build Tienda',
+            sessionName: 'Examen Tienda',
+            local: false
+        }
     }],
 
     //
