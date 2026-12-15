@@ -5,8 +5,8 @@ export const config = {
     // ====================
     // WebdriverIO supports running e2e tests as well as unit and component tests.
     runner: 'local',
-    user: process.env.BROWSERSTACK_USER,
-    key:  process.env.BROWSERSTACK_KEY,
+    user: process.env.BROWSERSTACK_USERNAME,
+    key:  process.env.BROWSERSTACK_ACCESS_KEY,
     hostname: 'hub.browserstack.com',
     port: 443,
     path: '/wd/hub',
