@@ -6,7 +6,6 @@ pipeline {
     }
 
     environment {
-        // Credenciales guardadas en Jenkins (no las escribas en el código)
         BROWSERSTACK_USER = credentials('browserstack-user')
         BROWSERSTACK_KEY  = credentials('browserstack-key')
     }
@@ -39,10 +38,13 @@ pipeline {
 
     post {
         always {
-            allure includeProperties: false, results: [[path: 'allure-results']]
-            archiveArtifacts artifacts: 'allure-results/**', allowEmptyArchive: true
+            script {
+                try {
+                    allure includeProperties: false, results: [[path: 'allure-results']]
+                } catch (err) {
+                    echo "No se pudo generar Allure: ${err.getMessage()}"
+                }
+            }
         }
-        success { echo 'Pipeline exitoso' }
-        failure { echo 'Pipeline fallido' }
     }
 }
