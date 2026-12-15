@@ -59,7 +59,7 @@ export const config = {
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': 'bs://PEGA_AQUI_TU_ID',
+        'appium:app': 'bs://973363f57531047d898664b90d0756519459f996',
         'appium:autoGrantPermissions': true,
         'appium:newCommandTimeout': 300,
         'bstack:options': {
