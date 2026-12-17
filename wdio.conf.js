@@ -59,7 +59,7 @@ export const config = {
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': process.env.BROWSERSTACK_APP_URL || 'bs://973363f57531047d898664b90d0756519459f996', // app subida a BrowserStack
+        'appium:app': process.env.BROWSERSTACK_APP_URL || 'bs://300bda42993956a731570da8482779c5d0da13f0', // app subida a BrowserStack
         'appium:autoGrantPermissions': true,
         'appium:newCommandTimeout': 300,
         'bstack:options': {

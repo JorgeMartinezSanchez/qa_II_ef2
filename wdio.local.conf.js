@@ -18,6 +18,25 @@ function resolveAdb() {
     return candidates.find((candidate) => candidate === 'adb' || existsSync(candidate)) || 'adb'
 }
 
+/**
+ * Deja un único servidor adb vivo (el del SDK, el mismo que usa Appium) antes
+ * de crear sesiones. Si en paralelo otro cliente adb distinto (p. ej.
+ * /usr/bin/adb) arranca su propio servidor, el cliente del SDK lo reemplaza a
+ * mitad de la corrida, se caen los transportes y UiAutomator2 muere con
+ * "the instrumentation process is not running (probably crashed)".
+ */
+async function ensureAdbServer() {
+    const adb = resolveAdb()
+    console.log(`[wdio.local] adb: ${adb}`)
+
+    try {
+        await execFileAsync(adb, ['start-server'], { timeout: 30000 })
+        await execFileAsync(adb, ['wait-for-device'], { timeout: 60000 })
+    } catch (error) {
+        console.warn(`[wdio.local] No se pudo preparar adb con "${adb}": ${error.message}`)
+    }
+}
+
 async function takeAdbScreenshot(udid) {
     const adb = resolveAdb()
     const args = [...(udid ? ['-s', udid] : []), 'exec-out', 'screencap', '-p']
@@ -56,6 +75,7 @@ export const config = {
     user: undefined,
     key: undefined,
     services: [],
+    onPrepare: ensureAdbServer,
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',

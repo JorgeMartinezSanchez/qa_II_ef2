@@ -12,6 +12,6 @@ Scenario: Login exitoso con credenciales válidas
     And Estoy en la pagina de login e ingreso "jbalbontin" y "JosueGenial67!"
     Then hago click en iniciar sesion
     And Reservo el hotel "H101"
-    And Elijo 2 noches de reserva
+    And Elijo 1 noches de reserva
     And Completo el resto del formulario
     Then Confirmo la reserva

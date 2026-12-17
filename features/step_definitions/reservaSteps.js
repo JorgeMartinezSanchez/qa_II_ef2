@@ -17,5 +17,6 @@ When('Completo el resto del formulario', async() => {
 })
 
 Then('Confirmo la reserva', async() => {
+    await browser.takeScreenshot()
     await HabitacionPage.confirmarEstadia.click()
 })
