@@ -1,155 +1,144 @@
-[90m2026-12-16T00:32:42.416Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service started with id: 903175ab-8bec-46cb-a846-27c36816f393
-[90m2026-12-16T00:32:42.421Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _options data: {"buildIdentifier":"${BUILD_NUMBER}","browserstackLocal":false}
-[90m2026-12-16T00:32:42.422Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m webdriver capabilities data: [{"platformName":"Android","appium:automationName":"UiAutomator2","appium:platformVersion":"15.0","appium:app":"/home/jorge/Downloads/tienda-qa-5.apk","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300}]
-[90m2026-12-16T00:32:42.426Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _config data: {"rootDir":"/home/jorge/UCB/2026-2/Software Quality Assurance II/Examen_final_2/qa_II_ef2","specs":["./features/**/*.feature"],"suites":{},"exclude":[],"capabilities":[],"logLevel":"info","logLevels":{},"groupLogsByTestSpec":false,"excludeDriverLogs":[],"bail":0,"waitforInterval":100,"waitforTimeout":10000,"framework":"cucumber","reporters":[["allure",{"outputDir":"allure-results","disableWebdriverStepsReporting":true,"disableWebdriverScreenshotsReporting":false,"useCucumberStepReporter":true}]],"services":["appium",["browserstack",{"buildIdentifier":"${BUILD_NUMBER}","browserstackLocal":false}]],"maxInstances":1,"maxInstancesPerCapability":100,"injectGlobals":true,"filesToWatch":[],"connectionRetryTimeout":120000,"connectionRetryCount":3,"execArgv":[],"runnerEnv":{},"runner":"local","shard":{"current":1,"total":1},"specFileRetries":0,"specFileRetriesDelay":0,"specFileRetriesDeferred":false,"autoAssertOnTestEnd":true,"reporterSyncInterval":100,"reporterSyncTimeout":5000,"cucumberFeaturesWithLineNumbers":[],"mochaOpts":{"timeout":10000},"jasmineOpts":{"defaultTimeoutInterval":10000},"cucumberOpts":{"timeout":60000,"tags":"@buyProduct","require":["./features/step_definitions/**/*.js"],"backtrace":false,"requireModule":[],"dryRun":false,"failFast":false,"failAmbiguousDefinitions":true,"name":[],"snippets":true,"source":true,"strict":true,"ignoreUndefinedDefinitions":false},"onPrepare":[],"onWorkerStart":[],"onWorkerEnd":[],"before":[],"beforeSession":[],"beforeSuite":[],"beforeHook":[],"beforeTest":[],"beforeCommand":[],"afterCommand":[],"afterTest":[],"afterHook":[],"afterSuite":[],"afterSession":[],"after":[],"onComplete":[],"onReload":[],"beforeAssertion":[],"afterAssertion":[],"beforeFeature":[],"beforeScenario":[],"beforeStep":[],"afterStep":[],"afterScenario":[],"afterFeature":[],"_":["run","run"],"cucumber-opts":{"tags":"@buyProduct"},"$0":"/home/jorge/UCB/2026-2/Software Quality Assurance II/Examen_final_2/qa_II_ef2/node_modules/.bin/wdio","config-path":"wdio.conf.js","hostname":"hub.browserstack.com","port":443,"path":"/wd/hub","protocol":"https"}
-[90m2026-12-16T00:32:42.446Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Your wdio config file, the local config files it imports and package.json are captured with the debug logs at the end of the run, with values under known credential keys removed. To disable, set disableAutoCaptureLogs: true in the browserstack service options.
-[90m2026-12-16T00:32:42.447Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved wdio config file wdio.conf.js for auto-capture (strategy cli_config_path)
-[90m2026-12-16T00:32:42.448Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m username/accesskey not passed
-[90m2026-12-16T00:32:42.514Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:funnel:test-attempted: 3135.571166 -> 1797381162448.551 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:42.453Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
-[90m2026-12-16T00:32:42.454Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
-[90m2026-12-16T00:32:42.454Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
-[90m2026-12-16T00:32:42.455Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
-[90m2026-12-16T00:32:43.317Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
-[90m2026-12-16T00:32:43.337Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Is CLI running false
-[90m2026-12-16T00:32:43.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
-[90m2026-12-16T00:32:43.334Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
+[90m2026-12-17T02:26:47.129Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service started with id: 95b00d16-86f8-400e-bb05-c102a78f4d38
+[90m2026-12-17T02:26:47.136Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _options data: {"buildIdentifier":"${BUILD_NUMBER}","browserstackLocal":false}
+[90m2026-12-17T02:26:47.136Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m webdriver capabilities data: [{"platformName":"Android","appium:automationName":"UiAutomator2","appium:app":"bs://973363f57531047d898664b90d0756519459f996","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300,"bstack:options":{"deviceName":"Google Pixel 9","osVersion":"15.0","projectName":"Proyecto QA","buildName":"Build Tienda","sessionName":"Examen Tienda","local":false}}]
+[90m2026-12-17T02:26:47.138Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m _config data: {"rootDir":"/home/jorge/UCB/2026-2/Software Quality Assurance II/Examen_final_2/qa_II_ef2","specs":["./features/**/*.feature"],"suites":{},"exclude":[],"capabilities":[],"logLevel":"info","logLevels":{},"groupLogsByTestSpec":false,"excludeDriverLogs":[],"bail":0,"waitforInterval":100,"waitforTimeout":10000,"framework":"cucumber","reporters":[["allure",{"outputDir":"allure-results","disableWebdriverStepsReporting":true,"disableWebdriverScreenshotsReporting":false,"useCucumberStepReporter":true}]],"services":["appium",["browserstack",{"buildIdentifier":"${BUILD_NUMBER}","browserstackLocal":false}]],"maxInstances":1,"maxInstancesPerCapability":100,"injectGlobals":true,"filesToWatch":[],"connectionRetryTimeout":120000,"connectionRetryCount":3,"execArgv":[],"runnerEnv":{},"runner":"local","shard":{"current":1,"total":1},"specFileRetries":0,"specFileRetriesDelay":0,"specFileRetriesDeferred":false,"autoAssertOnTestEnd":true,"reporterSyncInterval":100,"reporterSyncTimeout":5000,"cucumberFeaturesWithLineNumbers":[],"mochaOpts":{"timeout":10000},"jasmineOpts":{"defaultTimeoutInterval":10000},"cucumberOpts":{"timeout":60000,"require":["./features/step_definitions/**/*.js"],"backtrace":false,"requireModule":[],"dryRun":false,"failFast":false,"failAmbiguousDefinitions":true,"name":[],"snippets":true,"source":true,"strict":true,"tags":"","ignoreUndefinedDefinitions":false},"onPrepare":[],"onWorkerStart":[],"onWorkerEnd":[],"before":[],"beforeSession":[],"beforeSuite":[],"beforeHook":[],"beforeTest":[],"beforeCommand":[],"afterCommand":[],"afterTest":[],"afterHook":[],"afterSuite":[],"afterSession":[],"after":[],"onComplete":[],"onReload":[],"beforeAssertion":[],"afterAssertion":[],"beforeFeature":[],"beforeScenario":[],"beforeStep":[],"afterStep":[],"afterScenario":[],"afterFeature":[],"_":["run","run"],"$0":"/home/jorge/UCB/2026-2/Software Quality Assurance II/Examen_final_2/qa_II_ef2/node_modules/.bin/wdio","config-path":"wdio.conf.js","hostname":"hub.browserstack.com","port":443,"path":"/wd/hub","protocol":"https"}
+[90m2026-12-17T02:26:47.153Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Your wdio config file, the local config files it imports and package.json are captured with the debug logs at the end of the run, with values under known credential keys removed. To disable, set disableAutoCaptureLogs: true in the browserstack service options.
+[90m2026-12-17T02:26:47.155Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved wdio config file wdio.conf.js for auto-capture (strategy cli_config_path)
+[90m2026-12-17T02:26:47.156Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m username/accesskey not passed
+[90m2026-12-17T02:26:47.231Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:funnel:test-attempted: 5073.282386 -> 1797474407156.0906 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:47.160Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-12-17T02:26:47.162Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-12-17T02:26:47.162Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
+[90m2026-12-17T02:26:47.163Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-12-17T02:26:48.069Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
+[90m2026-12-17T02:26:48.090Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Is CLI running false
+[90m2026-12-17T02:26:48.071Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
+[90m2026-12-17T02:26:48.087Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
     at _BrowserstackCLI.start (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:19063:17)
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
     at async _BrowserstackCLI.startMain (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18920:9)
     at async _BrowserstackCLI.bootstrap (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18906:11)
     at async BrowserstackLauncherService.onPrepare (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:21347:9)
-[90m2026-12-16T00:32:43.335Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
-[90m2026-12-16T00:32:43.336Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
-[90m2026-12-16T00:32:43.337Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m app is not defined in browserstack-service config, skipping ...
-[90m2026-12-16T00:32:43.339Z[39m [33mWARN[39m [97m@wdio/browserstack-service[39m Skipping buildIdentifier as buildName is not passed.
-[90m2026-12-16T00:32:43.341Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending launch start event
-[90m2026-12-16T00:32:43.360Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkInit: 3132.775662 -> 1797381162445.7556 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:43.360Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkStart: 3137.789896 -> 1797381162450.7698 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:43.361Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 3139.439353 -> 1797381162452.4194 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:43.361Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 3142.72857 -> 1797381162455.7085 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:43.369Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Setting runSmartSelection: enabled=false, mode=relevantFirst
-[90m2026-12-16T00:32:43.370Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [_extractBuildDetails] Extracted - projectName: undefined, buildName: undefined, buildIdentifier: undefined
-[90m2026-12-16T00:32:44.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Start_Build] Success response: {"success":false,"errors":[{"message":"Access to BrowserStack denied due to incorrect credentials.","key":""}],"error_trace_id":"9be558a5-67b8-4a14-9397-77d5e50cf895"}
-[90m2026-12-16T00:32:44.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Test Plan Id sent in request: undefined
-[90m2026-12-16T00:32:44.319Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m TEST REPORTING AND ANALYTICS Build creation failed null
-[90m2026-12-16T00:32:44.322Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m browserstackLocal is not enabled - skipping...
-[90m2026-12-16T00:32:44.323Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:pre-test: 3130.202991 -> 1797381162443.1829 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:44.323Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:testhub:start: 4029.067828 -> 1797381163342.0479 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:47.386Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 8060.887535 -> 1797381167373.8674 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:32:49.671Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
-[90m2026-12-16T00:32:49.673Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
-[90m2026-12-16T00:32:49.674Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
-[90m2026-12-16T00:32:49.676Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
-[90m2026-12-16T00:32:50.509Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
-[90m2026-12-16T00:32:50.513Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
-[90m2026-12-16T00:32:50.533Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
+[90m2026-12-17T02:26:48.088Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-12-17T02:26:48.089Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-12-17T02:26:48.090Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m app is not defined in browserstack-service config, skipping ...
+[90m2026-12-17T02:26:48.096Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending launch start event
+[90m2026-12-17T02:26:48.114Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkInit: 5070.061267 -> 1797474407152.8694 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:48.114Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkStart: 5075.100261 -> 1797474407157.9084 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:48.114Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 5076.627292 -> 1797474407159.4353 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:48.114Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 5080.676691 -> 1797474407163.4849 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:48.123Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Setting runSmartSelection: enabled=false, mode=relevantFirst
+[90m2026-12-17T02:26:48.123Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [_extractBuildDetails] Extracted - projectName: undefined, buildName: undefined, buildIdentifier: undefined
+[90m2026-12-17T02:26:49.042Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Start_Build] Success response: {"success":false,"errors":[{"message":"Access to BrowserStack denied due to incorrect credentials.","key":""}],"error_trace_id":"a38d8a8a-669b-458f-a1e5-3a1492729755"}
+[90m2026-12-17T02:26:49.043Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Test Plan Id sent in request: undefined
+[90m2026-12-17T02:26:49.044Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m TEST REPORTING AND ANALYTICS Build creation failed null
+[90m2026-12-17T02:26:49.047Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m browserstackLocal is not enabled - skipping...
+[90m2026-12-17T02:26:49.129Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:pre-test: 5067.965854 -> 1797474407150.774 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:49.130Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:testhub:start: 6014.283544 -> 1797474408097.0916 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:49.130Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 7020.328078 -> 1797474409103.1362 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:26:51.788Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-12-17T02:26:51.788Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-12-17T02:26:51.789Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
+[90m2026-12-17T02:26:51.789Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-12-17T02:26:52.589Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
+[90m2026-12-17T02:26:52.593Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
+[90m2026-12-17T02:26:52.611Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
     at _BrowserstackCLI.start (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:19063:17)
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
     at async _BrowserstackCLI.startMain (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18920:9)
     at async _BrowserstackCLI.bootstrap (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18906:11)
     at async BrowserstackService.beforeSession (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:22861:9)
-[90m2026-12-16T00:32:50.536Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
-[90m2026-12-16T00:32:50.536Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
-[90m2026-12-16T00:32:50.542Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
-[90m2026-12-16T00:32:51.254Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 2252.449965 -> 1797381169666.932 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:51.254Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 2253.9477 -> 1797381169668.4297 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:51.255Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 2254.648916 -> 1797381169669.1309 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:51.255Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2261.505697 -> 1797381169675.9875 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:51.255Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 3122.694956 -> 1797381170537.177 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:58.978Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking ended - remote session created successfully
-[90m2026-12-16T00:32:59.024Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:device-allocation: 3124.4802 -> 1797381170538.9622 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.025Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 11562.973281 -> 1797381178977.4553 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.025Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:pre-initialization: 11564.088875 -> 1797381178978.5708 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.025Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:post-initialization: 11566.807525 -> 1797381178981.2896 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.025Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automate:print-buildlink: 11566.965647 -> 1797381178981.4475 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.191Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId 2d3b7530-34b5-4043-b898-731037f7991b
-[90m2026-12-16T00:32:59.325Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 11776.378361 -> 1797381179190.8604 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.325Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 11868.812286 -> 1797381179283.2942 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:32:59.325Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 11879.62427 -> 1797381179294.1062 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:03.624Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 16204.534895 -> 1797381183619.0168 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:03.624Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 16206.813957 -> 1797381183621.296 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:04.837Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 17415.878995 -> 1797381184830.3608 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:04.837Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 17418.328634 -> 1797381184832.8105 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:06.259Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 18837.760507 -> 1797381186252.2424 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:06.259Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 18839.762768 -> 1797381186254.2446 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:10.391Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 22969.122908 -> 1797381190383.6047 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:10.392Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 22971.167262 -> 1797381190385.6492 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:10.814Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 23383.446745 -> 1797381190797.9287 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:10.814Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 23390.278642 -> 1797381190804.7605 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:14.072Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 26644.750833 -> 1797381194059.2327 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:14.072Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 26647.254077 -> 1797381194061.736 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:16.491Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 29070.361132 -> 1797381196484.843 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:16.491Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 29071.97072 -> 1797381196486.4526 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:17.647Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 30227.404332 -> 1797381197641.8862 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:17.648Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 30229.10076 -> 1797381197643.5828 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:18.523Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 31102.169352 -> 1797381198516.6514 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:18.523Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 31104.05262 -> 1797381198518.5347 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.005Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Accessibility after scenario hook. Before sending test stop event
-[90m2026-12-16T00:33:21.017Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Update job with sessionId 2d3b7530-34b5-4043-b898-731037f7991b
-[90m2026-12-16T00:33:21.019Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
-[90m2026-12-16T00:33:21.019Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 33587.729061 -> 1797381201002.211 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 33590.233899 -> 1797381201004.7158 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook:after: 33602.572745 -> 1797381201017.0547 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:quit: 33602.666756 -> 1797381201017.1487 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automate:session-status: 33602.855045 -> 1797381201017.337 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:listener:worker-end: 33604.307455 -> 1797381201018.7893 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:percy:teardown: 33605.012181 -> 1797381201019.4941 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:21.023Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:worker:save-data: 33605.137363 -> 1797381201019.6194 (timeOrigin: 1797381167414.482)
-[90m2026-12-16T00:33:22.236Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 42918.432477 -> 1797381202231.4124 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:33:24.372Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
-[90m2026-12-16T00:33:24.374Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
-[90m2026-12-16T00:33:24.375Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
-[90m2026-12-16T00:33:24.377Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
-[90m2026-12-16T00:33:25.303Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
-[90m2026-12-16T00:33:25.306Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
-[90m2026-12-16T00:33:25.322Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
+[90m2026-12-17T02:26:52.613Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-12-17T02:26:52.613Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-12-17T02:26:52.623Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
+[90m2026-12-17T02:26:53.827Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 2631.605888 -> 1797474411786.8499 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:53.827Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 2631.999629 -> 1797474411787.2434 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:53.827Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 2632.195583 -> 1797474411787.4395 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:53.827Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2634.192953 -> 1797474411789.4368 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:53.827Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 3458.968706 -> 1797474412614.2126 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.175Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
+[90m2026-12-17T02:26:57.175Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
+[90m2026-12-17T02:26:57.182Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook:after: 8017.645837 -> 1797474417172.8896 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.182Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:quit: 8017.678823 -> 1797474417172.9226 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.182Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automate:session-status: 8017.871348 -> 1797474417173.1152 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.182Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:listener:worker-end: 8018.914747 -> 1797474417174.1587 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.183Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:percy:teardown: 8020.790765 -> 1797474417176.0347 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.183Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:worker:save-data: 8021.163126 -> 1797474417176.407 (timeOrigin: 1797474409155.244)
+[90m2026-12-17T02:26:57.197Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m DriverInitFailure payload {"errorMessage":"[DriverInitError] WebDriver new session response is missing a session id or capabilities. WebdriverIO requires a W3C WebDriver server.","framework":"WebdriverIO-cucumber","driverType":"webdriverio","event":"sdk:driver:init:failure","timestamp":1797474417197,"worker":"0-0","platform":0,"sdkRunId":null}
+[90m2026-12-17T02:26:57.996Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sent EDS event DriverInitFailure | Status 200
+[90m2026-12-17T02:26:58.055Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 15965.121353 -> 1797474418047.9294 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:27:00.090Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-12-17T02:27:00.090Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-12-17T02:27:00.091Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
+[90m2026-12-17T02:27:00.091Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-12-17T02:27:00.980Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
+[90m2026-12-17T02:27:00.983Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
+[90m2026-12-17T02:27:00.999Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
     at _BrowserstackCLI.start (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:19063:17)
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
     at async _BrowserstackCLI.startMain (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18920:9)
     at async _BrowserstackCLI.bootstrap (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18906:11)
     at async BrowserstackService.beforeSession (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:22861:9)
-[90m2026-12-16T00:33:25.324Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
-[90m2026-12-16T00:33:25.324Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
-[90m2026-12-16T00:33:25.329Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
-[90m2026-12-16T00:33:25.946Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 2106.950876 -> 1797381204368.377 (timeOrigin: 1797381202261.426)
-[90m2026-12-16T00:33:25.947Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 2108.353075 -> 1797381204369.779 (timeOrigin: 1797381202261.426)
-[90m2026-12-16T00:33:25.947Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 2109.036876 -> 1797381204370.463 (timeOrigin: 1797381202261.426)
-[90m2026-12-16T00:33:25.947Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2115.692028 -> 1797381204377.1182 (timeOrigin: 1797381202261.426)
-[90m2026-12-16T00:33:25.947Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 3063.929062 -> 1797381205325.355 (timeOrigin: 1797381202261.426)
-[90m2026-12-16T00:33:26.115Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 46794.533845 -> 1797381206107.514 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:33:28.630Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
-[90m2026-12-16T00:33:28.633Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
-[90m2026-12-16T00:33:28.634Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
-[90m2026-12-16T00:33:28.635Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
-[90m2026-12-16T00:33:29.509Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
-[90m2026-12-16T00:33:29.513Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
-[90m2026-12-16T00:33:29.530Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
+[90m2026-12-17T02:27:01.001Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-12-17T02:27:01.001Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-12-17T02:27:01.006Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
+[90m2026-12-17T02:27:01.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 1999.109118 -> 1797474420088.6982 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:01.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 1999.538281 -> 1797474420089.1274 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:01.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 1999.742468 -> 1797474420089.3315 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:01.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2001.769658 -> 1797474420091.359 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:01.710Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 2912.62387 -> 1797474421002.213 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.153Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
+[90m2026-12-17T02:27:04.153Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
+[90m2026-12-17T02:27:04.160Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook:after: 6061.517533 -> 1797474424151.1067 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.161Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:quit: 6061.55203 -> 1797474424151.141 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.161Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automate:session-status: 6061.752503 -> 1797474424151.3416 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.161Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:listener:worker-end: 6062.808768 -> 1797474424152.398 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.161Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:percy:teardown: 6064.342465 -> 1797474424153.9316 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.161Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:worker:save-data: 6064.498498 -> 1797474424154.0876 (timeOrigin: 1797474418089.589)
+[90m2026-12-17T02:27:04.175Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m DriverInitFailure payload {"errorMessage":"[DriverInitError] WebDriver new session response is missing a session id or capabilities. WebdriverIO requires a W3C WebDriver server.","framework":"WebdriverIO-cucumber","driverType":"webdriverio","event":"sdk:driver:init:failure","timestamp":1797474424175,"worker":"0-1","platform":0,"sdkRunId":null}
+[90m2026-12-17T02:27:04.942Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sent EDS event DriverInitFailure | Status 200
+[90m2026-12-17T02:27:05.033Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:setup: 22944.506396 -> 1797474425027.3145 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:27:07.710Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m startMain: Starting main process
+[90m2026-12-17T02:27:07.711Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Configuring Cli path.
+[90m2026-12-17T02:27:07.711Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
+[90m2026-12-17T02:27:07.712Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m Current CLI Path Found: 
+[90m2026-12-17T02:27:08.551Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m response {"message":"Unauthorized"}
+[90m2026-12-17T02:27:08.555Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Resolved binary path: 
+[90m2026-12-17T02:27:08.570Z[39m [31mERROR[39m [97m@wdio/browserstack-service[39m bootstrap: failed to bootstrap Error: Failed to get CLI binary path. CLI setup failed.
     at _BrowserstackCLI.start (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:19063:17)
     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
     at async _BrowserstackCLI.startMain (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18920:9)
     at async _BrowserstackCLI.bootstrap (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:18906:11)
     at async BrowserstackService.beforeSession (file:///home/jorge/UCB/2026-2/Software%20Quality%20Assurance%20II/Examen_final_2/qa_II_ef2/node_modules/@wdio/browserstack-service/build/index.js:22861:9)
-[90m2026-12-16T00:33:29.531Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
-[90m2026-12-16T00:33:29.532Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
-[90m2026-12-16T00:33:29.537Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
-[90m2026-12-16T00:33:30.503Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 2480.021763 -> 1797381208626.1128 (timeOrigin: 1797381206146.091)
-[90m2026-12-16T00:33:30.503Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 2481.797783 -> 1797381208627.889 (timeOrigin: 1797381206146.091)
-[90m2026-12-16T00:33:30.503Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 2482.639658 -> 1797381208628.7307 (timeOrigin: 1797381206146.091)
-[90m2026-12-16T00:33:30.503Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2489.222893 -> 1797381208635.314 (timeOrigin: 1797381206146.091)
-[90m2026-12-16T00:33:30.503Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 3386.83308 -> 1797381209532.924 (timeOrigin: 1797381206146.091)
-[90m2026-12-16T00:33:30.984Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Inside OnComplete hook..
-[90m2026-12-16T00:33:30.989Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
-[90m2026-12-16T00:33:30.984Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending stop launch event
-[90m2026-12-16T00:33:30.988Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [STOP_BUILD] Missing Authentication Token/ Build ID
-[90m2026-12-16T00:33:30.992Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkStop: 51671.680973 -> 1797381210984.661 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:33:30.992Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:testhub:stop: 51673.053589 -> 1797381210986.0337 (timeOrigin: 1797381159312.98)
-[90m2026-12-16T00:33:30.993Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service run ended for id: 903175ab-8bec-46cb-a846-27c36816f393 testhub id: undefined
-[90m2026-12-16T00:33:30.994Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m username/accesskey not passed
-[90m2026-12-16T00:33:30.994Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m If facing any issues, please contact BrowserStack support with the Build Run Id - 903175ab-8bec-46cb-a846-27c36816f393
-[90m2026-12-16T00:33:30.996Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Uploading logs failed due to no credentials
-[90m2026-12-16T00:33:31.971Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Starting upload for worker 345742
-[90m2026-12-16T00:33:31.985Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Total events from files: 53
-[90m2026-12-16T00:33:33.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Successfully uploaded to EDS: Bravo
-[90m2026-12-16T00:33:33.324Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Cleaned up 2 temporary report files
+[90m2026-12-17T02:27:08.572Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m stop: CLI stop triggered
+[90m2026-12-17T02:27:08.572Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Unconfiguring modules
+[90m2026-12-17T02:27:08.576Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Device allocation tracking started - waiting for WebDriverIO to create remote session
+[90m2026-12-17T02:27:08.892Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook: 2644.153921 -> 1797474427709.4849 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:08.892Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driverInit: 2644.562327 -> 1797474427709.8933 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:08.892Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:on-bootstrap: 2644.758272 -> 1797474427710.0894 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:08.892Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:cli:check-update: 2646.699888 -> 1797474427712.031 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:08.892Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:findNearestHub: 3507.895895 -> 1797474428573.227 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown started
+[90m2026-12-17T02:27:11.318Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m teardown ended
+[90m2026-12-17T02:27:11.327Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:hook:after: 6251.143613 -> 1797474431316.4746 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.327Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:driver:quit: 6251.174999 -> 1797474431316.506 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.327Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automate:session-status: 6251.548892 -> 1797474431316.88 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.327Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:listener:worker-end: 6252.579164 -> 1797474431317.9102 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.327Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:percy:teardown: 6253.874558 -> 1797474431319.2056 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.328Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:worker:save-data: 6254.017697 -> 1797474431319.3486 (timeOrigin: 1797474425065.331)
+[90m2026-12-17T02:27:11.343Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m DriverInitFailure payload {"errorMessage":"[DriverInitError] WebDriver new session response is missing a session id or capabilities. WebdriverIO requires a W3C WebDriver server.","framework":"WebdriverIO-cucumber","driverType":"webdriverio","event":"sdk:driver:init:failure","timestamp":1797474431343,"worker":"0-2","platform":0,"sdkRunId":null}
+[90m2026-12-17T02:27:12.213Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sent EDS event DriverInitFailure | Status 200
+[90m2026-12-17T02:27:12.544Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Inside OnComplete hook..
+[90m2026-12-17T02:27:12.547Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m File /home/jorge/.browserstack already exist
+[90m2026-12-17T02:27:12.544Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Sending stop launch event
+[90m2026-12-17T02:27:12.546Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [STOP_BUILD] Missing Authentication Token/ Build ID
+[90m2026-12-17T02:27:12.550Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:automationFrameworkStop: 30461.689567 -> 1797474432544.4976 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:27:12.550Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Timestamp conversion for sdk:testhub:stop: 30462.726756 -> 1797474432545.535 (timeOrigin: 1797474402082.808)
+[90m2026-12-17T02:27:12.550Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m BrowserStack service run ended for id: 95b00d16-86f8-400e-bb05-c102a78f4d38 testhub id: undefined
+[90m2026-12-17T02:27:12.551Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m username/accesskey not passed
+[90m2026-12-17T02:27:12.551Z[39m [96mINFO[39m [97m@wdio/browserstack-service[39m If facing any issues, please contact BrowserStack support with the Build Run Id - 95b00d16-86f8-400e-bb05-c102a78f4d38
+[90m2026-12-17T02:27:12.553Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m Uploading logs failed due to no credentials
+[90m2026-12-17T02:27:13.411Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Starting upload for worker 1020023
+[90m2026-12-17T02:27:13.419Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Total events from files: 37
+[90m2026-12-17T02:27:14.285Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Successfully uploaded to EDS: Bravo
+[90m2026-12-17T02:27:14.294Z[39m [32mDEBUG[39m [97m@wdio/browserstack-service[39m [Performance Upload] Cleaned up 4 temporary report files
