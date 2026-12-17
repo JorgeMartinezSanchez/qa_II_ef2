@@ -1,6 +1,7 @@
 import { When, Then } from '@wdio/cucumber-framework'
 import ShopPage from '../../pageobjects/shopPage.js'
 import ProductPage from '../../pageobjects/productPage.js'
+import PhoneSystemPage from '../../pageobjects/phoneSystemPage.js'
 
 When('doy click al producto con instancia {int}', async(instanciaProducto) => {
     await ShopPage.agregarCarrito(instanciaProducto).click()
@@ -33,6 +34,6 @@ When('selecciono la franja horaria de la mañana', async() => {
 })
 
 Then('confirmo el pedido', async() => {
-    await ProductPage.irAConfirmarPedido()
+    await PhoneSystemPage.swipeUp()
     await ProductPage.confirmarPedido.click()
 })

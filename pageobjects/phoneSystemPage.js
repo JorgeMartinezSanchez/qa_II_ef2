@@ -31,14 +31,11 @@ class PhoneSystemPage {
 
 
     async swipeUp(){
-        const { width, height } = await driver.getWindowSize()
+        const home = await this.homeScreen;
         await driver.execute('mobile: swipeGesture', {
-            left: 0,
-            top: Math.round(height * 0.2),
-            width,
-            height: Math.round(height * 0.6),
-            direction: 'up',
-            percent: 0.75
+            elementId: home.elementId,
+            direction: 'up',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
         });
     }
 
