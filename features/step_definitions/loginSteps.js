@@ -8,5 +8,6 @@ Given('Estoy en la pagina de login e ingreso {string} y {string}', async (userna
 
 Then('hago click en iniciar sesion', async () => {
     await LoginPage.ClickOnLogin()
-    await browser.takeScreenshot()
+    await driver.pause(3000);
+    await browser.takeScreenshot();
 })

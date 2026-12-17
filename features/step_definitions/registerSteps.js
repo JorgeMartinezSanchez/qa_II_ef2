@@ -28,4 +28,6 @@ When('tipo de cliente: {string}', async(cliente) => {
 Then('marco terminos y condiciones y le doy a crear cuenta', async() => {
     await RegisterPage.aceptarTermCondiciones.click()
     await RegisterPage.crearCuentaBoton.click()
+    await driver.takeScreenshot();
+    await driver.pause(2000);
 })

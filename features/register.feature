@@ -4,7 +4,7 @@ Feature: Registrar en la tienda
 Scenario: Login exitoso con credenciales válidas
     Given Entro a la pagina de registrarme para ingresar las siguentes credenciales
     When nombre completo: "Josue Balbontin"
-    And correo: "josuebalbontin@example.com"
+    And correo: "josuemamaguevo2000@example.com"
     And alias: "jbalbontin"
     And contraseña: "JosueGenial67!"
     And tipo de cliente: "Cliente"
