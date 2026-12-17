@@ -1,25 +1,25 @@
 class RegisterPage {
-    get nuevaCuentaBoton() { return $('~Crear una cuenta') }
+    get nuevaCuentaBoton() { return $('~Regístrese') }
 
     get nombreCompletoInput() { return $('android=new UiSelector().className("android.widget.EditText").instance(0)') }
 
-    get correoInput() { return $('android=new UiSelector().className("android.widget.EditText").instance(1)') }
+    get correoInput() { return $('android=new UiSelector().text("nombre@correo.test")') }
 
-    get aliasInput() { return $('~Elija un alias para ingresar') }
+    get aliasInput() { return $('~Identificador que usará en el hotel') }
 
-    get contrasenaInput() { return $('android=new UiSelector().resourceId("registro-clave")')}
+    get contrasenaInput() { return $('android=new UiSelector().resourceId("alta-clave-nueva")')}
 
-    get repContrasenaInput() { return $('android=new UiSelector().className("android.widget.EditText").instance(4)') }
+    get repContrasenaInput() { return $('android=new UiSelector().resourceId("casilla-clave-confirmacion")') }
 
-    get elegirTipoClienteBoton() { return $('~Abrir lista de tipos de cliente') }
+    get elegirTipoUsuarioBoton() { return $('~Seleccione…, ▾') }
     tipoOpcion(opcion) { return $(`~${opcion}`) }
 
-    get aceptarTermCondiciones() { return $('~Acepto las condiciones de uso') }
+    get aceptarTermCondiciones() { return $('android=new UiSelector().className("android.view.ViewGroup").instance(10)') }
 
-    get crearCuentaBoton() { return $('~Guardar el nuevo cliente') }
+    get crearCuentaBoton() { return $('~Guardar mi cuenta nueva') }
 
     async seleccionarTipoCLiente(clienteTipo){
-        await this.elegirTipoClienteBoton.click()
+        await this.elegirTipoUsuarioBoton.click()
         await this.tipoOpcion(clienteTipo).click()
     }
 

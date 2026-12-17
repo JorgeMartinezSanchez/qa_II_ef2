@@ -1,7 +1,7 @@
 class LoginPage {
-    get emailUsermaneInput() { return $('android=new UiSelector().description("Usuario para ingresar")')}
-    get passwordInput() { return $('android=new UiSelector().className("android.widget.EditText").instance(1)')}
-    get ingresarBtn() { return $('~Ingresar')}
+    get emailUsermaneInput() { return $('android=new UiSelector().className("android.widget.EditText").instance(0)')}
+    get passwordInput() { return $('android=new UiSelector().resourceId("casilla-clave-hotel")')}
+    get ingresarBtn() { return $('~Iniciar mi sesión en recepción')}
     
     async Login(emailUsername, password){
         await this.emailUsermaneInput.setValue(emailUsername)

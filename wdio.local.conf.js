@@ -60,7 +60,7 @@ export const config = {
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
         'appium:platformVersion': '15.0',
-        'appium:app': '/home/jorge/Downloads/tienda-qa-5.apk',
+        'appium:app': '/home/jorge/Downloads/hotel-qa-2.apk',
         'appium:autoGrantPermissions': true,
         'appium:newCommandTimeout': 300
     }],
