@@ -3,27 +3,36 @@ class PhoneSystemPage {
     get homeScreen() { return $('android=new UiSelector().className("android.view.ViewGroup").instance(7)')}
 
     async goToApps(){
-        const home = await this.homeScreen;
+        const { width, height } = await driver.getWindowSize()
         await driver.execute('mobile: swipeGesture', {
-            elementId: home.elementId,
+            left: 0,
+            top: Math.round(height * 0.2),
+            width,
+            height: Math.round(height * 0.6),
             direction: 'up',     // 'up' | 'down' | 'left' | 'right'
             percent: 0.75        // qué tanto del elemento recorrer
         });
     }
 
     async swipeLeft(){
-        const home = await this.homeScreen;
+        const { width, height } = await driver.getWindowSize()
         await driver.execute('mobile: swipeGesture', {
-            elementId: home.elementId,
+            left: 0,
+            top: Math.round(height * 0.2),
+            width,
+            height: Math.round(height * 0.6),
             direction: 'left',     // 'up' | 'down' | 'left' | 'right'
             percent: 0.75        // qué tanto del elemento recorrer
         });
     }
 
     async swipeRight(){
-        const home = await this.homeScreen;
+        const { width, height } = await driver.getWindowSize()
         await driver.execute('mobile: swipeGesture', {
-            elementId: home.elementId,
+            left: 0,
+            top: Math.round(height * 0.2),
+            width,
+            height: Math.round(height * 0.6),
             direction: 'right',     // 'up' | 'down' | 'left' | 'right'
             percent: 0.75        // qué tanto del elemento recorrer
         });
@@ -31,18 +40,24 @@ class PhoneSystemPage {
 
 
     async swipeUp(){
-        const home = await this.homeScreen;
+        const { width, height } = await driver.getWindowSize()
         await driver.execute('mobile: swipeGesture', {
-            elementId: home.elementId,
+            left: 0,
+            top: Math.round(height * 0.2),
+            width,
+            height: Math.round(height * 0.6),
             direction: 'up',     // 'up' | 'down' | 'left' | 'right'
             percent: 0.75        // qué tanto del elemento recorrer
         });
     }
 
     async swipeDown(){
-        const home = await this.homeScreen;
+        const { width, height } = await driver.getWindowSize()
         await driver.execute('mobile: swipeGesture', {
-            elementId: home.elementId,
+            left: 0,
+            top: Math.round(height * 0.2),
+            width,
+            height: Math.round(height * 0.6),
             direction: 'down',     // 'up' | 'down' | 'left' | 'right'
             percent: 0.75        // qué tanto del elemento recorrer
         });
