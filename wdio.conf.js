@@ -59,7 +59,7 @@ export const config = {
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': 'bs://PEGA_AQUI_TU_ID', // url del apk subido a BrowserStack
+        'appium:app': process.env.BROWSERSTACK_APP_URL || 'bs://973363f57531047d898664b90d0756519459f996', // app subida a BrowserStack
         'appium:autoGrantPermissions': true,
         'appium:newCommandTimeout': 300,
         'bstack:options': {
