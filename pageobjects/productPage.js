@@ -1,4 +1,5 @@
 import { daysFromToday, formatDate } from "../utils/dateutils.js"
+import PhoneSystemPage from "./phoneSystemPage.js"
 
 class ProductPage {
     get direccionInput() { return $('android=new UiSelector().resourceId("despacho-direccion-input")')}
@@ -16,6 +17,14 @@ class ProductPage {
         const targetDate = daysFromToday(dias)
         
         await this.diaDeCalendario(formatDate(targetDate)).click()
+    }
+
+    async irAConfirmarPedido(maxIntentos = 8){
+        for (let intento = 0; intento < maxIntentos; intento++) {
+            const botones = await $$('~Confirmar pedido')
+            if (botones.length > 0 && await botones[0].isDisplayed().catch(() => false)) return
+            await PhoneSystemPage.swipeUp()
+        }
     }
 }
 
