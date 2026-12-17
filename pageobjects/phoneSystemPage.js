@@ -1,0 +1,72 @@
+class PhoneSystemPage {
+
+    get homeScreen() { return $('android=new UiSelector().className("android.view.ViewGroup").instance(7)')}
+
+    async goToApps(){
+        const home = await this.homeScreen;
+        await driver.execute('mobile: swipeGesture', {
+            elementId: home.elementId,
+            direction: 'up',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
+        });
+    }
+
+    async swipeLeft(){
+        const home = await this.homeScreen;
+        await driver.execute('mobile: swipeGesture', {
+            elementId: home.elementId,
+            direction: 'left',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
+        });
+    }
+
+    async swipeRight(){
+        const home = await this.homeScreen;
+        await driver.execute('mobile: swipeGesture', {
+            elementId: home.elementId,
+            direction: 'right',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
+        });
+    }
+
+
+    async swipeUp(){
+        const home = await this.homeScreen;
+        await driver.execute('mobile: swipeGesture', {
+            elementId: home.elementId,
+            direction: 'up',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
+        });
+    }
+
+    async swipeDown(){
+        const home = await this.homeScreen;
+        await driver.execute('mobile: swipeGesture', {
+            elementId: home.elementId,
+            direction: 'down',     // 'up' | 'down' | 'left' | 'right'
+            percent: 0.75        // qué tanto del elemento recorrer
+        });
+    }
+
+    async goBack(){
+        await driver.back();
+    }
+
+    async goHome(){
+        await driver.pressKeyCode(3);
+    }
+
+    async goRecentApps(){
+        await driver.pressKeyCode(187);
+    }
+
+    async closeBackgroundAppSwipe(){
+        await driver.execute('mobile: dragGesture', {
+            startX: 540, startY: 1972,
+            endX: 540,   endY: 90,
+            speed: 2500   // píxeles por segundo
+        });
+    }
+}
+
+export default new PhoneSystemPage();

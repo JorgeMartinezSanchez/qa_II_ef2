@@ -2,3 +2,4 @@ node_modules/
 capabilites-browserstack.js
 capabilites.json
 browserstack-apk-uploading-command.txt
+*.apk

@@ -59,17 +59,10 @@ export const config = {
     capabilities: [{
         platformName: 'Android',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': 'bs://973363f57531047d898664b90d0756519459f996',
+        'appium:platformVersion': '15.0',
+        'appium:app': '/home/jorge/Downloads/tienda-qa-5.apk',   // ruta absoluta
         'appium:autoGrantPermissions': true,
-        'appium:newCommandTimeout': 300,
-        'bstack:options': {
-            deviceName: 'Google Pixel 9',
-            osVersion: '15.0',
-            projectName: 'Proyecto QA',
-            buildName: 'Build Tienda',
-            sessionName: 'Examen Tienda',
-            local: false
-        }
+        'appium:newCommandTimeout': 300
     }],
 
     //
